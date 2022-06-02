@@ -51,7 +51,7 @@
 | Resize mode            | Action                                       |
 |------------------------|----------------------------------------------|
 | `Win` + `r`            | resize mode                                  |
-| `←, `→`,`↑`, `↓`       | resize window                                |
+| `←`, `→`,`↑`, `↓`      | resize window                                |
 | `Return, `Esc`         | quit resize mode                             |
 
 ### layouts
@@ -64,8 +64,8 @@
 | `Win` + `w`            | switch to tabbed layout                      |
 | `Win` + `e`            | switch to split layout                       |
 | `Win` + `Shift` + `f`  | floating mode toggle                         |
-| `Win` + `Page_Up`      | focus floating toggle                        |
-| `Win` + `Page_Down`    | focus floating toggle                        |
+| `Win` + `PageUp`       | focus floating toggle                        |
+| `Win` + `PageDown`     | focus floating toggle                        |
 | `Win` + `a`            | focus parent                                 |
 | `Win` + `Shift` + `a`  | focus child                                  |
 
