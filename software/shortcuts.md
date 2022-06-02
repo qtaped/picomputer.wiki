@@ -52,7 +52,7 @@
 |------------------------|----------------------------------------------|
 | `Win` + `r`            | resize mode                                  |
 | `←`, `→`,`↑`, `↓`      | resize window                                |
-| `Return, `Esc`         | quit resize mode                             |
+| `Return`, `Esc`        | quit resize mode                             |
 
 ### layouts
 
