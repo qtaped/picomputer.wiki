@@ -1,4 +1,7 @@
-# piComputer i3 shortcuts
+# piComputer shortcuts
+
+piComputer interface is based on [i3](https://i3wm.org/) with custom shortcuts.  
+You can edit `$HOME/.picomputer/config/i3` to change them.
 
 ## Main
 
