@@ -41,7 +41,7 @@ Files concerned are in _system_ folder.
 
 Some tweaks are needed in order to rotate the screen and get the right resolution with graphic acceleration. In both console and graphical mode.
 
-1. Setup HDMI
+### 1. Setup HDMI  
 copy `system/config.txt` to `/boot/`  
 ```
 sudo mv /boot/config.txt /boot/config.txt.backup
@@ -50,16 +50,15 @@ sudo cp $HOME/.picomputer/system/config.txt /boot/
 
 _Note: In this file, a GPIO Default State is changed, it allows you to turn on/off the screen by controlling output2 on retroPSU, and always keep it on if piComputer restart._  
 
-2. Rotate screen in console mode
+### 2. Rotate screen in console mode  
 add `fbcon=rotate:3` to file `/boot/cmdline.txt` (see example)  
 
-3. Graphical acceleration
+### 3. Graphical acceleration  
 Run `raspi-config` to install `glamor` drivers.  
 copy `system/00-picomputer.conf`  
 `sudo cp $HOME/.picomputer/system/00-picomputer.conf /usr/share/X11/xorg.conf.d/`  
   
-4. Increase and change font in console mode (optional)
-
+### 4. Increase and change font in console mode (optional)  
 Edit `/etc/default/console-setup` to include the following:
 ```
 FONTFACE="TerminusBold"
@@ -67,4 +66,6 @@ FONTSIZE="12x24"
 ```
  
 ## Reboot
-`reboot` your piComputer.
+`reboot` your piComputer.  
+
+Et voila !

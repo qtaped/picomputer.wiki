@@ -5,7 +5,7 @@ Welcome to the [piComputer](https://github.com/qtaped/picomputer) wiki!
 > This project is at his early stage. It is not guaranteed to work. But it works. I guess.
 
 ## Software
-<img src="images/piComputer_screenshot.png" width="100%">
+<img src="../images/piComputer_screenshot.png" width="100%">
 
 * [Installation Guide](./installation)
 * [Shortcuts List](./shortcuts)
@@ -13,11 +13,13 @@ Welcome to the [piComputer](https://github.com/qtaped/picomputer) wiki!
 * Config files
 
 ## Hardware
-<img src="images/piComputer_blender.png" width="100%">
+<img src="../images/piComputer_blender.png" width="100%">
+
 * [Components](./components)
 * [3D Print Guide](./3dprint)
 * Wiring Diagram
 * Assembly Manual
+
 
 ```
      _ _____                   _
