@@ -23,6 +23,7 @@ You can edit `$HOME/.picomputer/config/i3` to change them.
 | `Win` + `b`            | open bluetooth controls                      |
 | `Win` + `Shift` + `n`  | close all notifications                      |
 | `Win` + `p`            | take a screenshot                            |
+| `Win` + `Alt` + `Esc`  | lock mode                                    |
 
 
 ## Navigation
