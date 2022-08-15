@@ -2,16 +2,57 @@
 
 This is a _how to_ guide to install piComputer. Work in progress.  
 
-## Install a minimal Raspberry Pi OS
+## Step 1: Install a minimal Raspberry Pi OS
 
 Install a minimal ~~raspian~~ [Raspberry Pi OS](https://www.raspberrypi.com/software/) on your pi following official guide. 
 
 _Setup wifi and ssh. You'll need an internet access._
 
 
-## Get configuration files and scripts
+## Step 2: Make the screen work
 
-Connect to your pi thru ssh (or plug your pi to a standard hdmi screen, the wide screen does not work out of the box).  
+The wide screen does not work out of the box, you have to connect to your pi thru ssh (or plug your pi to a standard hdmi screen during this step).  
+
+Sample files are in [_system_](../tree/main/system/) folder.  
+
+
+### 2.1 Setup HDMI  
+
+Make a backup of your config:  
+`sudo mv /boot/config.txt /boot/config.txt.backup` 
+  
+Download & copy `system/config.txt` to `/boot/`:  
+`sudo wget -L https://raw.githubusercontent.com/qtaped/picomputer/main/system/config.txt -P /boot/` 
+  
+_Note: In this file, a GPIO Default State is changed, it allows you to turn on/off the screen by controlling output2 on retroPSU, and always keep it on if piComputer restart._  
+
+### 2.2 Rotate screen in console mode  
+Append `fbcon=rotate:3` to file `/boot/cmdline.txt`  
+
+`sudo printf ' fbcon=rotate:3' >> /boot/cmdline.txt` 
+
+`/boot/cmdline.txt` should look like this: 
+
+```
+console=serial0,115200 console=tty1 root=PARTUUID=XXXXXXXX-XX rootfstype=ext4 fsck.repair=yes rootwait logo.nologo fbcon=rotate:3 
+```
+
+### 2.3 Graphical acceleration  
+Run `sudo raspi-config`, go to `Advanced Options` and enable `Glamor` graphic acceleration.  
+Download & copy `system/00-picomputer.conf`  
+`sudo wget -L  https://raw.githubusercontent.com/qtaped/picomputer/main/system/00-picomputer.conf -P /usr/share/X11/xorg.conf.d/`
+
+### 2.4 Increase and change font in console mode (optional)  
+Edit `/etc/default/console-setup` to include the following:
+```
+FONTFACE="TerminusBold"
+FONTSIZE="12x24"
+```
+### 2.5 Reboot  
+`reboot` your piComputer. At this stage, the wide screen should work.
+
+
+## Step 3: Get configuration files and scripts
 
 Clone (or [download](https://github.com/qtaped/picomputer/archive/refs/heads/main.zip)) and run the install bash script.
 
@@ -33,39 +74,7 @@ _e.g. 	$HOME/.picomputer/config/i3  →  $HOME/.config/i3/config_
 
 
 
-## Tweak files
-
-> **At this stage, the install script DOES NOT copy those files, you have to do it manually**
-
-Files concerned are in _system_ folder.  
-
-Some tweaks are needed in order to rotate the screen and get the right resolution with graphic acceleration. In both console and graphical mode.
-
-### 1. Setup HDMI  
-copy `system/config.txt` to `/boot/`  
-```
-sudo mv /boot/config.txt /boot/config.txt.backup
-sudo cp $HOME/.picomputer/system/config.txt /boot/
-```
-
-_Note: In this file, a GPIO Default State is changed, it allows you to turn on/off the screen by controlling output2 on retroPSU, and always keep it on if piComputer restart._  
-
-### 2. Rotate screen in console mode  
-add `fbcon=rotate:3` to file `/boot/cmdline.txt` (see example)  
-
-### 3. Graphical acceleration  
-Run `raspi-config` to install `glamor` drivers.  
-copy `system/00-picomputer.conf`  
-`sudo cp $HOME/.picomputer/system/00-picomputer.conf /usr/share/X11/xorg.conf.d/`  
-  
-### 4. Increase and change font in console mode (optional)  
-Edit `/etc/default/console-setup` to include the following:
-```
-FONTFACE="TerminusBold"
-FONTSIZE="12x24"
-```
- 
-## Reboot
+## Step 4: Reboot
 `reboot` your piComputer.  
 
 Et voila !
