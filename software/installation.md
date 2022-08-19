@@ -19,17 +19,23 @@ Sample files are in [_system_](../tree/main/system/) folder.
 ### 2.1 Setup HDMI  
 
 Make a backup of your config:  
-`sudo mv /boot/config.txt /boot/config.txt.backup` 
+```
+sudo mv /boot/config.txt /boot/config.txt.backup
+```
   
 Download & copy `system/config.txt` to `/boot/`:  
-`sudo wget -L https://raw.githubusercontent.com/qtaped/picomputer/main/system/config.txt -P /boot/` 
+```
+sudo wget -L https://raw.githubusercontent.com/qtaped/picomputer/main/system/config.txt -P /boot/
+```
   
 _Note: In this file, a GPIO Default State is changed, it allows you to turn on/off the screen by controlling output2 on retroPSU, and always keep it on if piComputer restart._  
 
 ### 2.2 Rotate screen in console mode  
 Append `fbcon=rotate:3` to file `/boot/cmdline.txt`  
 
-`sudo printf ' fbcon=rotate:3' >> /boot/cmdline.txt` 
+```
+sudo printf ' fbcon=rotate:3' >> /boot/cmdline.txt
+```
 
 `/boot/cmdline.txt` should look like this: 
 
@@ -40,7 +46,9 @@ console=serial0,115200 console=tty1 root=PARTUUID=XXXXXXXX-XX rootfstype=ext4 fs
 ### 2.3 Graphical acceleration  
 Run `sudo raspi-config`, go to `Advanced Options` and enable `Glamor` graphic acceleration.  
 Download & copy `system/00-picomputer.conf`  
-`sudo wget -L  https://raw.githubusercontent.com/qtaped/picomputer/main/system/00-picomputer.conf -P /usr/share/X11/xorg.conf.d/`
+```
+sudo wget -L  https://raw.githubusercontent.com/qtaped/picomputer/main/system/00-picomputer.conf -P /usr/share/X11/xorg.conf.d/
+```
 
 ### 2.4 Increase and change font in console mode (optional)  
 Edit `/etc/default/console-setup` to include the following:
