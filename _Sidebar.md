@@ -4,8 +4,8 @@
 
 * [Installation Guide](./installation)
 * [Shortcuts List](./shortcuts)
-* Scripts
-* Config files
+* [Scripts](./scripts)
+* [Config files](./config)
 
 # Hardware
 

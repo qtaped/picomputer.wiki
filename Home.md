@@ -9,8 +9,8 @@ Welcome to the [piComputer](https://github.com/qtaped/picomputer) wiki!
 
 * [Installation Guide](./installation)
 * [Shortcuts List](./shortcuts)
-* Scripts
-* Config files
+* [Scripts](./scripts)
+* [Config files](./config)
 
 ## Hardware
 <img src="https://github.com/qtaped/picomputer/blob/main/images/piComputer_blender.png" width="100%">
