@@ -106,6 +106,5 @@ You can edit `$HOME/.picomputer/config/i3` to change them.
 |------------------------|----------------------------------------------|
 | `Win` + `Shift` + `s`  | turn on/off screen                           |
 | `Win` + `Shift` + `r`  | restart i3 window manager                    |
-| `Win` + `Shift` + `e`  | logout session                               |
 | `Win` + `Shift` + `Esc`| lock the piComputer                          |
-| `Win` + `Esc`          | open shutdown menu to poweroff or reboot     |
+| `Win` + `Esc`          | powermenu (logout, reboot, poweroff, ...)    |
