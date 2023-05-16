@@ -70,7 +70,7 @@ e.g.
 sudo apt install git
 git clone https://github.com/qtaped/picomputer.git
 cd picomputer
-chmod +X install.sh
+chmod +x install.sh
 ./install.sh
 ```
 
