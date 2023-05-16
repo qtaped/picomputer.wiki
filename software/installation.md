@@ -32,9 +32,10 @@ _Note: In this file, a GPIO Default State is changed, it allows you to turn on/o
 
 ### 2.2 Rotate screen in console mode  
 Append `fbcon=rotate:3` to file `/boot/cmdline.txt`  
+Optional: append `logo.nologo` if you do not like raspberries.
 
 ```
-sudo printf ' fbcon=rotate:3' >> /boot/cmdline.txt
+sudo awk '{$0 = $0 " logo.nologo fbcon=rotate:3"} 1' /boot/cmdline.txt | sudo tee /boot/cmdline.txt >/dev/null
 ```
 
 `/boot/cmdline.txt` should look like this: 
