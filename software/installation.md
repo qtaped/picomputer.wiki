@@ -11,7 +11,7 @@ _Setup wifi and ssh. You'll need an internet access._
 
 ## Extra: Experimental configuration script for preparing the installation
 
-You can skip steps 2 to 4 and use this script instead: [qtaped/sysconfig.sh](https://gist.github.com/qtaped/18fdb9f3b234d248b707ba084617372f)
+**You can skip steps 2 to 4** and use this script instead: [qtaped/sysconfig.sh](https://gist.github.com/qtaped/18fdb9f3b234d248b707ba084617372f)
 Download and execute it on your piComputer.
 
 ```
@@ -20,9 +20,10 @@ chmod +x syslog.sh
 ./syslog.sh
 ```
 
-<details>
-<summary>Step 2: Make the screen work</summary>
 ## Step 2: Make the screen work
+
+<details>
+<summary>(Manual)</summary>
 
 The wide screen does not work out of the box, you have to connect to your pi thru ssh (or plug your pi to a standard hdmi screen during this step).  
 
@@ -75,9 +76,10 @@ FONTSIZE="12x24"
 
 </details>
 
-<details>
-<summary>Step 3: Get configuration files and scripts</summary>
 ## Step 3: Get configuration files and scripts
+
+<details>
+<summary>(Manual)</summary>
 
 Clone (or [download](https://github.com/qtaped/picomputer/archive/refs/heads/main.zip)) and run the install bash script.
 
