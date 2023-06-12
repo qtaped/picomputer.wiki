@@ -17,7 +17,7 @@ Setup wifi and ssh. You'll need an internet access to download packages.
 Download and execute setup script on your piComputer:
 
 ```
-curl -s https://raw.githubusercontent.com/qtaped/picomputer/main/setup.sh | bash
+bash -c "$(curl https://raw.githubusercontent.com/qtaped/picomputer/main/setup.sh)"
 ```
 
 ## 3. Run the install script
