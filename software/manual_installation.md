@@ -46,7 +46,8 @@ console=serial0,115200 console=tty1 root=PARTUUID=XXXXXXXX-XX rootfstype=ext4 fs
 ### Graphical acceleration  
 Run `sudo raspi-config`, then:    
 * Go to `Advanced Options` install `GL Driver` and choose `Full KMS`
-* Enable `Glamor` graphics acceleration  
+* Enable `Glamor` graphics acceleration
+
 Download & copy `system/00-picomputer.conf`  
 ```
 sudo wget -L  https://raw.githubusercontent.com/qtaped/picomputer/main/system/00-picomputer.conf -P /usr/share/X11/xorg.conf.d/
