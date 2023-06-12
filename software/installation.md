@@ -2,7 +2,7 @@
 
 This is the _how to_ guide to install piComputer.  
 
-## Install a minimal Raspberry Pi OS
+## 1. Install a minimal Raspberry Pi OS
 
 Install a minimal ~~raspian~~ [Raspberry Pi OS](https://www.raspberrypi.com/software/) on your pi following official guide. 
 
@@ -10,7 +10,7 @@ Install a minimal ~~raspian~~ [Raspberry Pi OS](https://www.raspberrypi.com/soft
 
 Setup wifi and ssh. You'll need an internet access to download packages.
 
-## Run the setup script
+## 2. Run the setup script
 
 > The wide screen does not work out of the box, you'll have to connect to your pi via ssh (or plug your pi to a standard hdmi screen) to execute the setup script.
 
@@ -20,7 +20,7 @@ Download and execute setup script on your piComputer:
 curl -s https://raw.githubusercontent.com/qtaped/picomputer/main/setup.sh | bash
 ```
 
-## Run the install script
+## 3. Run the install script
 
 After setup and reboot, you can execute _install.sh_ script on your piComputer:
 
