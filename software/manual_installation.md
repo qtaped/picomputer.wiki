@@ -1,4 +1,4 @@
-You can avoid all these steps by symply [running setup script](./installation).  
+You can avoid all these steps by simply [running setup script](./installation).  
 
 > This is for information only, it may be out-of-date
 
