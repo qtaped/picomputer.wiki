@@ -1,5 +1,5 @@
 # 3D-Printed Case
-<img src="https://github.com/qtaped/picomputer/blob/main/images/piComputer_blender.png" width="100%">
+<img src="https://github.com/qtaped/picomputer/blob/main/assets/piComputer_blender.png" width="100%">
 
 _work in progress, STL are coming soon_  
 

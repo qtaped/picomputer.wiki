@@ -29,3 +29,18 @@ bash ~/picomputer-main/install.sh
 ```
 
 Follow instructions, `reboot`, et voilà!
+
+## 4. Extras
+
+### "More RAM"
+
+Script from [Pi-Apps](https://github.com/Botspot/pi-apps/).  
+
+This script enables ZRAM and attempts to optimize its effectiveness on Raspberry Pi computers.  
+[More informations](https://github.com/Botspot/pi-apps/tree/master/apps/More%20RAM)  
+
+Run this command to install it without installing Pi-Apps:
+
+```
+bash -c "$(curl https://raw.githubusercontent.com/Botspot/pi-apps/master/apps/More%20RAM/install)"
+```
