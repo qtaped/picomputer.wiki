@@ -6,7 +6,10 @@ This is the _how to_ guide to install piComputer.
 
 Install a minimal ~~raspian~~ [Raspberry Pi OS](https://www.raspberrypi.com/software/) on your pi following official guide. 
 
-**Choose Raspberry Pi OS Lite (64-bit)**
+**Choose Raspberry Pi OS (Legacy, 64-bit)**  
+
+Last working version tested: [2024-03-12-raspios-bullseye-arm64-lite](https://downloads.raspberrypi.com/raspios_oldstable_lite_arm64/images/raspios_oldstable_lite_arm64-2024-03-12/2024-03-12-raspios-bullseye-arm64-lite.img.xz)  
+Newer version does not have experimental OpenGL (Full KMS) and glamor acceleration.  
 
 Setup wifi and ssh. You'll need an internet access to download packages.
 
